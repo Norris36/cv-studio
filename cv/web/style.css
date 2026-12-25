@@ -1,3 +1,133 @@
+/* Brand fonts (option C), self-hosted so Chrome embeds them in the PDF
+   and never falls back to a system font. All OFL, see fonts/OFL-*.txt.
+   Fraunces: name and headings. Source Serif 4: body.
+   Instrument Sans: dates, contact details and small labels. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/fraunces-latin-ext-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/fraunces-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-ext-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-ext-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-ext-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-ext-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/source-serif-4-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin-ext-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin-ext-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* Content pages get real top/bottom margins so Chrome never prints into
    them; horizontal spacing stays in .content padding. */
 @page {
@@ -12,12 +142,21 @@
 }
 
 :root {
-  --navy: #1f3864;
-  --steel: #2e5984;
-  --slate: #44546a;
-  --ink: #222831;
-  --muted: #5b6472;
-  --hairline: #d8dce2;
+  /* Jens brand palette (see brand guide). Old names kept so the editor
+     rules further down keep working. */
+  --navy: #173D6D;        /* Ocean Blue 400 */
+  --steel: #173D6D;       /* Ocean Blue 400 */
+  --ink: #1A1814;         /* brand Dark */
+  --muted: #89683B;       /* Sand 600: small secondary text */
+  --hairline: #E2CAAA;    /* Sand 200: dividers */
+  --hairline-soft: #EEE0CD; /* Sand 100: row and job dividers */
+  --on-blue: #FAF5ED;     /* brand Light, text on Ocean Blue */
+  --on-blue-soft: #BCC7D5; /* Ocean Blue 100 */
+  --sand-rule: rgba(196, 149, 84, 0.6); /* Sand 400 dividers on the sidebar */
+  --accent: #FF6A1C;      /* Sunset Orange: the one accent, under the name */
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Source Serif 4", Georgia, serif;
+  --font-label: "Instrument Sans", Helvetica, Arial, sans-serif;
   --content-pad: 0.65in;
   --sidebar-width: 2.5in;
 }
@@ -27,10 +166,33 @@
 html, body {
   margin: 0;
   padding: 0;
-  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: var(--font-body);
   color: var(--ink);
   font-size: 10.3pt;
   line-height: 1.45;
+  /* ATS: no ligature glyphs, so copied text is always plain letters. */
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0, "dlig" 0;
+}
+
+/* Headings use Fraunces; small labels and dates use Instrument Sans. */
+.sidebar h1,
+.col-title,
+.section-title,
+.job-title,
+.sub-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.skills-block h2,
+.contact,
+.badge,
+.strengths span,
+.snap-dates,
+.role .dates {
+  font-family: var(--font-label);
+  font-variant-numeric: tabular-nums;
 }
 
 /* ---------- hero (full first page: sidebar + profile column) ---------- */
@@ -47,7 +209,7 @@ html, body {
   flex: 0 0 var(--sidebar-width);
   width: var(--sidebar-width);
   background: var(--navy);
-  color: #fff;
+  color: var(--on-blue);
   padding: 0.3in 0.26in;
 }
 
@@ -58,21 +220,31 @@ html, body {
   object-fit: cover;
   display: block;
   margin: 0 auto 0.1in;
-  border: 3px solid rgba(255, 255, 255, 0.25);
+  border: 3px solid rgba(250, 245, 237, 0.25);
 }
 
 .sidebar h1 {
   font-size: 15pt;
   text-align: center;
   margin: 0 0 0.04in;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
+}
+
+/* The single Sunset Orange accent on the CV: a short rule under the name. */
+.sidebar h1::after {
+  content: "";
+  display: block;
+  width: 0.45in;
+  height: 2px;
+  margin: 0.05in auto 0;
+  background: var(--accent);
 }
 
 .tagline {
   text-align: center;
   font-size: 8.8pt;
   font-style: italic;
-  color: #cdd7e8;
+  color: var(--on-blue-soft);
   margin: 0 0 0.08in;
 }
 
@@ -80,7 +252,7 @@ html, body {
   text-align: center;
   font-size: 7.2pt;
   font-style: italic;
-  color: #9fb1cc;
+  color: var(--on-blue-soft);
   margin: 0 0 0.1in;
 }
 
@@ -88,8 +260,9 @@ html, body {
   font-size: 8.8pt;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #cdd7e8;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  font-weight: 600;
+  color: var(--on-blue-soft);
+  border-bottom: 1px solid var(--sand-rule);
   padding-bottom: 0.03in;
   margin: 0.12in 0 0.06in;
 }
@@ -106,7 +279,7 @@ html, body {
 .contact {
   margin-top: 0.05in;
   padding-top: 0.06in;
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  border-top: 1px solid var(--sand-rule);
   font-size: 8pt;
 }
 
@@ -125,9 +298,9 @@ html, body {
   width: 0.2in;
   height: 0.2in;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(250, 245, 237, 0.15);
   font-size: 6.2pt;
-  font-weight: 700;
+  font-weight: 600;
   flex: 0 0 auto;
 }
 
@@ -143,7 +316,7 @@ html, body {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   padding-bottom: 0.02in;
-  border-bottom: 2px solid rgba(255, 255, 255, 0.45);
+  border-bottom: 2px solid var(--sand-rule);
 }
 
 .intro {
@@ -173,12 +346,12 @@ html, body {
 
 .snapshot-table td {
   padding: 0.05in 0.08in 0.05in 0;
-  border-bottom: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline-soft);
   vertical-align: top;
 }
 
 .snap-company {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--steel);
   width: 32%;
 }
@@ -220,7 +393,7 @@ html, body {
 .job { margin-bottom: 0.26in; }
 
 .job + .job {
-  border-top: 1px solid var(--hairline);
+  border-top: 1px solid var(--hairline-soft);
   padding-top: 0.2in;
 }
 
@@ -237,6 +410,12 @@ html, body {
   font-style: italic;
   margin: 0 0 0.15in;
   break-after: avoid;
+}
+
+/* Instrument Sans has no italic file; keep dates upright instead of faking it. */
+.role .dates {
+  font-style: normal;
+  font-size: 8.8pt;
 }
 
 .intro-text {
