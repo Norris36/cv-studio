@@ -86,7 +86,7 @@
   <div class="job">
     <h3 class="job-title"{{ ea('experience[' ~ job_idx ~ '].company') }}>{{ job.company }}</h3>
     <p class="role">
-      <span{{ ea('experience[' ~ job_idx ~ '].role') }}>{{ job.role }}</span>{% if job.dates %} | <span{{ ea('experience[' ~ job_idx ~ '].dates') }}>{{ job.dates }}</span>{% endif %}{% if job.location %} | <span{{ ea('experience[' ~ job_idx ~ '].location') }}>{{ job.location }}</span>{% endif %}
+      <span{{ ea('experience[' ~ job_idx ~ '].role') }}>{{ job.role }}</span>{% if job.dates %} | <span class="dates"{{ ea('experience[' ~ job_idx ~ '].dates') }}>{{ job.dates }}</span>{% endif %}{% if job.location %} | <span{{ ea('experience[' ~ job_idx ~ '].location') }}>{{ job.location }}</span>{% endif %}
     </p>
     {% if job.intro %}<p class="intro-text"{{ ea('experience[' ~ job_idx ~ '].intro') }}>{{ job.intro }}</p>{% endif %}
 
